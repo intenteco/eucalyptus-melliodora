@@ -1,0 +1,4894 @@
+{
+  "document_kind": "claim_ledger",
+  "schema_version": "ecopunk-model-claims-v2",
+  "catalogue": {
+    "id": "ecopunk-model-deliverables",
+    "version": "2026-10-24.2",
+    "sha256": "c0cb76151bf5d0776afaae4d59d7427efb65633bf359d3f4c2bda83c361c91cb"
+  },
+  "subject": {
+    "entity_id": "urn:qualia:taxon:eucalyptus_melliodora",
+    "dossier_id": "ECO-WP-05A-eucalyptus-melliodora",
+    "families": [
+      "flora_funga"
+    ],
+    "source_revision": "working-eco-wp-05b",
+    "corpus_revision": "2026-11-18.1",
+    "requirements_baseline_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\tree-cases.md",
+    "package_content_refs": [
+      "ontology/taxon.ttl",
+      "ontology/index.ttl",
+      "dist/taxon.q42",
+      "dist/index.q42",
+      ".synth/bookmarks.json",
+      ".synth/jobs.json",
+      "synth.project.json",
+      "README.md",
+      "source/eucalyptus-melliodora.vibe",
+      "source/actuation.vibe",
+      "dist/eucalyptus-melliodora.hmc",
+      "dist/eucalyptus-melliodora.10d",
+      "dist/eucalyptus-melliodora-pbr.10d",
+      "dist/eucalyptus-melliodora-substrate.m64",
+      "dist/eucalyptus-melliodora-field.emf",
+      "dist/receipt.json",
+      "previews/front-view-assumed.png",
+      "previews/side-view-assumed.png",
+      "previews/three-quarter-view-assumed.png",
+      "previews/turnaround.png",
+      "previews/blueprint.svg",
+      "previews/spectral-slice.png",
+      "previews/bark-albedo.png",
+      "previews/bark-normal.png",
+      "previews/bark-orm.png",
+      "previews/review-receipt.json"
+    ],
+    "identifiers": [
+      {
+        "value": "urn:qualia:taxon:eucalyptus_melliodora",
+        "scheme": "qualia_urn",
+        "issuer_or_authority_ref": "IntentEco / QualiaDB",
+        "scope": "working_taxon_concept",
+        "source_ref": "ontology/taxon.ttl",
+        "association_status": "asserted",
+        "valid_from": "2026-11-18",
+        "valid_until": "",
+        "mapping_ref": "ontology/index.ttl"
+      },
+      {
+        "value": "did:q42:taxon:eucalyptus_melliodora",
+        "scheme": "did_q42",
+        "issuer_or_authority_ref": "IntentEco / QualiaDB",
+        "scope": "working_taxon_concept",
+        "source_ref": "ontology/taxon.ttl",
+        "association_status": "asserted",
+        "valid_from": "2026-11-18",
+        "valid_until": "",
+        "mapping_ref": "ontology/index.ttl"
+      },
+      {
+        "value": "https://id.biodiversity.org.au/node/apni/5294597",
+        "scheme": "APNI_APC_node",
+        "issuer_or_authority_ref": "CHAH / Australian Plant Census",
+        "scope": "species_taxon_concept",
+        "source_ref": "https://id.biodiversity.org.au/node/apni/5294597",
+        "association_status": "verified",
+        "valid_from": "2026-11-18",
+        "valid_until": "",
+        "mapping_ref": "ontology/taxon.ttl"
+      },
+      {
+        "value": "https://id.biodiversity.org.au/name/apni/99652",
+        "scheme": "APNI_name",
+        "issuer_or_authority_ref": "CHAH / Australian Plant Name Index",
+        "scope": "species_name",
+        "source_ref": "https://id.biodiversity.org.au/name/apni/99652",
+        "association_status": "verified",
+        "valid_from": "2026-11-18",
+        "valid_until": "",
+        "mapping_ref": "ontology/taxon.ttl"
+      },
+      {
+        "value": "GBIF:3176794",
+        "scheme": "GBIF_taxon_key",
+        "issuer_or_authority_ref": "GBIF Backbone Taxonomy",
+        "scope": "species_concept",
+        "source_ref": "https://www.gbif.org/species/3176794",
+        "association_status": "verified",
+        "valid_from": "2026-11-18",
+        "valid_until": "",
+        "mapping_ref": "ontology/taxon.ttl"
+      },
+      {
+        "value": "https://vicflora.rbg.vic.gov.au/flora/taxon/88981ca8-2834-4c0a-a06f-5b82401971c5",
+        "scheme": "VicFlora_UUID",
+        "issuer_or_authority_ref": "Royal Botanic Gardens Victoria",
+        "scope": "species_treatment",
+        "source_ref": "https://vicflora.rbg.vic.gov.au/flora/taxon/88981ca8-2834-4c0a-a06f-5b82401971c5",
+        "association_status": "verified",
+        "valid_from": "2026-11-18",
+        "valid_until": "",
+        "mapping_ref": "ontology/taxon.ttl"
+      },
+      {
+        "value": "eucalyptus_melliodora",
+        "scheme": "EUCLID_entity",
+        "issuer_or_authority_ref": "CSIRO / Centre for Australian National Biodiversity Research",
+        "scope": "species_treatment",
+        "source_ref": "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_melliodora.htm",
+        "association_status": "verified",
+        "valid_from": "2026-11-18",
+        "valid_until": "",
+        "mapping_ref": "ontology/taxon.ttl"
+      }
+    ],
+    "identifier_mapping_refs": [
+      "ontology/taxon.ttl",
+      "ontology/index.ttl"
+    ]
+  },
+  "reported_status": "incomplete",
+  "profiles": [
+    {
+      "id": "film",
+      "style": "",
+      "delivery_target": "",
+      "criteria_ref": "",
+      "status": "unassessed",
+      "representation_refs": []
+    },
+    {
+      "id": "open_world_game",
+      "style": "",
+      "delivery_target": "",
+      "criteria_ref": "",
+      "status": "unassessed",
+      "representation_refs": []
+    },
+    {
+      "id": "cartoon",
+      "style": "",
+      "delivery_target": "",
+      "criteria_ref": "",
+      "status": "unassessed",
+      "representation_refs": []
+    }
+  ],
+  "inventories": {
+    "admission_negative_case": [],
+    "animal_behaviour": [],
+    "animal_interaction": [],
+    "animal_process": [],
+    "animal_relation": [],
+    "animal_state": [],
+    "attachment": [],
+    "avatar_action": [],
+    "avatar_behaviour": [],
+    "avatar_expression": [],
+    "avatar_variant": [],
+    "behaviour": [],
+    "behaviour_case": [],
+    "clip": [],
+    "compatible_variant": [],
+    "component": [
+      {
+        "id": "organ-root-lignotuber",
+        "description": "PO:0025025 / PO:0025531 Deep taproot, 5-7 lateral sinker roots, buttress plate & prominent lignotuber",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "organ-bole-bark",
+        "description": "PO:0025004 Trunk with persistent fibrous/flaky yellow-brown to greyish-yellow box bark on lower/mid trunk, bright yellow inner_phloem_cambium, smooth white-cream-yellowish upper limbs",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "organ-boughs-crown",
+        "description": "PO:0009006 / PO:0020100 Wide rounded umbrella-like woodland crown boughs (pipe exponent 2.49, fork 42-64 deg) & pendulous branchlets",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "organ-foliage-juvenile",
+        "description": "PO:0025034 Petiolate ovate-elliptic to lanceolate grey-green juvenile foliage (2.5-6.5 x 0.9-3.5 cm, opposite 4-5 pairs then alternate)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "organ-foliage-adult",
+        "description": "PO:0025034 Dull grey-green/slaty-glaucous narrowly elliptical-to-slightly-falcate leaves (6-14 x 0.8-3.0 cm) with intramarginal vein set well in from margin",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "organ-umbel-buds",
+        "description": "PO:0009046 / PO:0006322 Profuse 7-flowered axillary umbels with clavate/ovoid buds, conical-beaked opercula, and outer staminodes",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "organ-capsule-fruit",
+        "description": "PO:0009001 Hemispherical-globose woody capsules (0.3-0.8 x 0.3-0.7 cm) with descending disc and 4-5 enclosed valves",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      }
+    ],
+    "contact_case": [],
+    "conversion": [],
+    "corrective": [],
+    "damage_transition": [],
+    "device_profile": [],
+    "environment_case": [],
+    "environment_layer": [],
+    "environment_process": [],
+    "environment_scenario": [],
+    "environment_transition": [],
+    "failure_mode": [],
+    "film_action": [],
+    "film_shot": [],
+    "film_simulation": [],
+    "game_interaction": [],
+    "graph_partition": [
+      {
+        "id": "gp-taxon-q42",
+        "description": "Compiled taxon, PO anatomy, allometry, InstanceState64, ecology, and Country provenance graph (451 quins)",
+        "source_ref": "dist/taxon.q42",
+        "compatibility_ref": "ontology/taxon.ttl"
+      },
+      {
+        "id": "gp-index-q42",
+        "description": "Compiled DCAT dataset and distribution manifest graph (100 quins)",
+        "source_ref": "dist/index.q42",
+        "compatibility_ref": "ontology/index.ttl"
+      }
+    ],
+    "installation_case": [],
+    "interaction": [],
+    "life_stage": [
+      {
+        "id": "stage-sapling",
+        "description": "InstanceState64 ontogenetic_age_norm 0.00-0.15: lignotuberous sapling with petiolate ovate-elliptic juvenile leaves",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "stage-pole",
+        "description": "InstanceState64 ontogenetic_age_norm 0.15-0.45: pole stage developing basal box bark and transitional adult foliage",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "stage-mature",
+        "description": "InstanceState64 ontogenetic_age_norm 0.45-0.80: spreading woodland specimen (15-32 m height, 0.7-1.4 m DBH, umbrella crown)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "stage-veteran",
+        "description": "InstanceState64 ontogenetic_age_norm 0.80-1.00: veteran hollow-bearing box tree (20-32 m height, 1.2-1.8 m DBH) with fauna hollows",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      }
+    ],
+    "lifecycle_transition": [],
+    "locomotor_mode": [],
+    "lod": [],
+    "lod_transition": [],
+    "made_process": [],
+    "made_scenario": [],
+    "material_map": [],
+    "mechanism": [],
+    "media_resource": [],
+    "micro_lifecycle": [],
+    "micro_process": [],
+    "micro_structure": [],
+    "movement": [],
+    "movement_scenario": [],
+    "movement_state": [],
+    "operating_mode": [],
+    "organ": [
+      {
+        "id": "organ-root-lignotuber",
+        "description": "PO:0025025 / PO:0025531 Deep taproot, 5-7 lateral sinker roots, buttress plate & prominent lignotuber",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "organ-bole-bark",
+        "description": "PO:0025004 Trunk with persistent fibrous/flaky yellow-brown to greyish-yellow box bark on lower/mid trunk, bright yellow inner_phloem_cambium, smooth white-cream-yellowish upper limbs",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "organ-boughs-crown",
+        "description": "PO:0009006 / PO:0020100 Wide rounded umbrella-like woodland crown boughs (pipe exponent 2.49, fork 42-64 deg) & pendulous branchlets",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "organ-foliage-juvenile",
+        "description": "PO:0025034 Petiolate ovate-elliptic to lanceolate grey-green juvenile foliage (2.5-6.5 x 0.9-3.5 cm, opposite 4-5 pairs then alternate)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "organ-foliage-adult",
+        "description": "PO:0025034 Dull grey-green/slaty-glaucous narrowly elliptical-to-slightly-falcate leaves (6-14 x 0.8-3.0 cm) with intramarginal vein set well in from margin",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "organ-umbel-buds",
+        "description": "PO:0009046 / PO:0006322 Profuse 7-flowered axillary umbels with clavate/ovoid buds, conical-beaked opercula, and outer staminodes",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "organ-capsule-fruit",
+        "description": "PO:0009001 Hemispherical-globose woody capsules (0.3-0.8 x 0.3-0.7 cm) with descending disc and 4-5 enclosed valves",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      }
+    ],
+    "payload_type": [],
+    "phenology": [],
+    "physical_component": [],
+    "physical_damage_case": [],
+    "physical_facet": [],
+    "physical_system": [],
+    "placement_rule": [],
+    "plant_damage": [],
+    "plant_motion": [],
+    "plant_process": [],
+    "plant_relation": [
+      {
+        "id": "relfam-ro-cooccurrence",
+        "description": "RO:0002081 Critically Endangered White Box-Yellow Box-Blakely's Red Gum Grassy Woodland co-occurrence (E. albens, E. blakelyi, E. microcarpa, E. polyanthemos)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "relfam-ro-symbiosis",
+        "description": "RO:0002444 ectomycorrhizal rhizosphere mutualism",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "relfam-ro-fauna-interaction",
+        "description": "RO:0002434 melliferous nectar forage and hollow nesting interactions (Anthochaera phrygia Regent Honeyeater, Lathamus discolor Swift Parrot, Petaurus norfolcensis, Phascolarctos cinereus)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      }
+    ],
+    "port": [],
+    "profile": [
+      {
+        "id": "film",
+        "description": "Film delivery profile",
+        "source_ref": "",
+        "compatibility_ref": ""
+      },
+      {
+        "id": "open_world_game",
+        "description": "Open-world game delivery profile",
+        "source_ref": "",
+        "compatibility_ref": ""
+      },
+      {
+        "id": "cartoon",
+        "description": "Cartoon representation with declared film/realtime delivery",
+        "source_ref": "",
+        "compatibility_ref": ""
+      }
+    ],
+    "qualification_case": [],
+    "qualification_run": [],
+    "query_case": [
+      {
+        "id": "qcase-taxon-dump",
+        "description": "query_sparql SELECT ?s ?p ?o WHERE { ?s ?p ?o } LIMIT 500 on dist/taxon.q42 (451 triples)",
+        "source_ref": "dist/taxon.q42",
+        "compatibility_ref": "ontology/taxon.ttl"
+      },
+      {
+        "id": "qcase-index-dump",
+        "description": "query_sparql SELECT ?s ?p ?o WHERE { ?s ?p ?o } LIMIT 500 on dist/index.q42 (100 triples)",
+        "source_ref": "dist/index.q42",
+        "compatibility_ref": "ontology/index.ttl"
+      }
+    ],
+    "relation_family": [
+      {
+        "id": "relfam-ro-cooccurrence",
+        "description": "RO:0002081 Critically Endangered White Box-Yellow Box-Blakely's Red Gum Grassy Woodland co-occurrence (E. albens, E. blakelyi, E. microcarpa, E. polyanthemos)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "relfam-ro-symbiosis",
+        "description": "RO:0002444 ectomycorrhizal rhizosphere mutualism",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "relfam-ro-fauna-interaction",
+        "description": "RO:0002434 melliferous nectar forage and hollow nesting interactions (Anthochaera phrygia Regent Honeyeater, Lathamus discolor Swift Parrot, Petaurus norfolcensis, Phascolarctos cinereus)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      }
+    ],
+    "render_feature": [],
+    "representation": [],
+    "resource_process": [],
+    "review_domain": [
+      {
+        "id": "revdom-technical",
+        "description": "Technical & SPARQL/Q42 verification review",
+        "source_ref": "dossier/claims.json",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "revdom-domain",
+        "description": "Botanical taxonomic & grassy woodland referent domain review",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\tree-cases.md"
+      },
+      {
+        "id": "revdom-visual",
+        "description": "Orthographic & silhouette visual inspection review (pending ECO-WP-05B)",
+        "source_ref": "previews/",
+        "compatibility_ref": "ECO-WP-GATE-W1"
+      },
+      {
+        "id": "revdom-rights",
+        "description": "SPC & First Nations Country / Local Contexts TK/BC rights review",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": ".synth/bookmarks.json"
+      }
+    ],
+    "rig": [],
+    "rig_compatibility": [],
+    "rig_feature": [],
+    "scientific_model": [],
+    "scientific_scale": [],
+    "secondary_system": [],
+    "section_view": [],
+    "sound": [],
+    "sound_event": [],
+    "source": [
+      {
+        "id": "src-euclid",
+        "description": "EUCLID Eucalyptus melliodora species key and morphology",
+        "source_ref": "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_melliodora.htm",
+        "compatibility_ref": "ontology/taxon.ttl"
+      },
+      {
+        "id": "src-plantnet",
+        "description": "PlantNET NSW Flora Online Eucalyptus melliodora treatment",
+        "source_ref": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Eucalyptus~melliodora&page=nswfl",
+        "compatibility_ref": "ontology/taxon.ttl"
+      },
+      {
+        "id": "src-apni-apc",
+        "description": "APNI Name 99652 and APC Node 5294597",
+        "source_ref": "https://id.biodiversity.org.au/node/apni/5294597",
+        "compatibility_ref": "ontology/taxon.ttl"
+      },
+      {
+        "id": "src-vicflora",
+        "description": "VicFlora Eucalyptus melliodora treatment",
+        "source_ref": "https://vicflora.rbg.vic.gov.au/flora/taxon/88981ca8-2834-4c0a-a06f-5b82401971c5",
+        "compatibility_ref": "ontology/taxon.ttl"
+      },
+      {
+        "id": "src-ala-gbif",
+        "description": "ALA and GBIF 3176794 occurrence and taxonomic backbone records",
+        "source_ref": "https://www.gbif.org/species/3176794",
+        "compatibility_ref": "ontology/taxon.ttl"
+      },
+      {
+        "id": "src-austraits",
+        "description": "AusTraits biophysical parameters (SLA, wood density, Young's modulus, xylem P50)",
+        "source_ref": "https://austraits.org",
+        "compatibility_ref": "ontology/taxon.ttl"
+      }
+    ],
+    "stimulus_response": [],
+    "surface": [],
+    "surface_state": [],
+    "toon_action": [],
+    "toon_render_case": [],
+    "toon_rig_feature": [],
+    "toon_target": [],
+    "trait": [
+      {
+        "id": "trait-pipe-exponent",
+        "description": "Shinozaki/WBE pipe-model exponent 2.49",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "trait-fork-angle",
+        "description": "Spreading woodland bough fork angle 42.0-64.0 deg (nominal 52.0 deg)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "trait-mature-height",
+        "description": "Mature woodland height 15.0-32.0 m",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "trait-dbh",
+        "description": "DBH 0.7-1.8 m",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "trait-sla",
+        "description": "Specific Leaf Area (SLA) 5.9 m2/kg",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "trait-wood-density",
+        "description": "Dense interlocked-grain wood density 1050.0 kg/m3 air-dry (basic 850-900, green 1200)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "trait-youngs-modulus",
+        "description": "Longitudinal Young's modulus E = 15.4 GPa",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "trait-xylem-p50",
+        "description": "Xylem P50 cavitation resistance -4.6 MPa",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "trait-nectar-sugar",
+        "description": "High melliferous nectar yield nectar_sugar_mg_per_flower nominal 2.8 (1.2-5.5) mg_sugar/flower/24h",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      },
+      {
+        "id": "trait-elevation",
+        "description": "Elevation range 100-900 m AHD",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "dist/taxon.q42"
+      }
+    ],
+    "transition": [],
+    "twin_model": [],
+    "variant": [
+      {
+        "id": "var-sapling",
+        "description": "Lignotuberous sapling ontogenetic state (0.00-0.15)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/index.ttl"
+      },
+      {
+        "id": "var-pole",
+        "description": "Pole ontogenetic state (0.15-0.45)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/index.ttl"
+      },
+      {
+        "id": "var-mature",
+        "description": "Spreading woodland specimen state (0.45-0.80)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/index.ttl"
+      },
+      {
+        "id": "var-veteran",
+        "description": "Veteran hollow-bearing box tree state (0.80-1.00)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/index.ttl"
+      }
+    ],
+    "work_procedure": [],
+    "world_case": [],
+    "subject_identifier": [
+      {
+        "id": "subjid-qualia-urn",
+        "description": "QualiaDB taxon concept URN urn:qualia:taxon:eucalyptus_melliodora",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/index.ttl"
+      },
+      {
+        "id": "subjid-did-q42",
+        "description": "Mathematical locator DID did:q42:taxon:eucalyptus_melliodora",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/index.ttl"
+      },
+      {
+        "id": "subjid-apni-apc-5294597",
+        "description": "APC/APNI species node 5294597 (name APNI 99652)",
+        "source_ref": "https://id.biodiversity.org.au/node/apni/5294597",
+        "compatibility_ref": "ontology/taxon.ttl"
+      },
+      {
+        "id": "subjid-gbif-3176794",
+        "description": "GBIF species key 3176794",
+        "source_ref": "https://www.gbif.org/species/3176794",
+        "compatibility_ref": "ontology/taxon.ttl"
+      }
+    ],
+    "identifier_mapping": [
+      {
+        "id": "map-taxon-to-did",
+        "description": "owl:sameAs equivalence between urn:qualia:taxon:eucalyptus_melliodora and did:q42:taxon:eucalyptus_melliodora",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/index.ttl"
+      },
+      {
+        "id": "map-taxon-to-external-registries",
+        "description": "Cross-mapping to APNI 99652, APC 5294597, GBIF 3176794, VicFlora, EUCLID, PlantNET NSW, ALA",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": ".synth/bookmarks.json"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "deliverable_id": "ID-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "partial",
+        "claim": "Subject taxon identifiers (urn:qualia:taxon:eucalyptus_melliodora, did:q42:taxon:eucalyptus_melliodora, APNI 99652, APC 5294597, GBIF 3176794, VicFlora, EUCLID, PlantNET) recorded; exact site and individual occurrence remain pending.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "dossier/claims.json"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-05B-site-referent"
+        ],
+        "remaining_work": "Resolve exact grassy woodland site/individual occurrence and complete domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ID-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "partial",
+        "claim": "Taxon concept, definition, InstanceState64 template, organ, and working release identifier mappings authored in ontology/taxon.ttl and ontology/index.ttl.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl"
+        ],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-05B"
+        ],
+        "remaining_work": "Add part/mesh/release SHA-256 mappings when .10d/.hmc are produced in ECO-WP-05B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ID-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "partial",
+        "claim": "Whole-organism template and 7 PO anatomical organ subsystems inventoried in ontology/taxon.ttl and dossier/claims.json.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "dist/taxon.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-sparql-taxon-verify"
+        ],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-05B"
+        ],
+        "remaining_work": "Bind semantic organ IDs to .vibe/.10d geometry submeshes in ECO-WP-05B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ID-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "partial",
+        "claim": "Three mandatory target profiles (film, open_world_game, cartoon) declared in dossier/claims.json as unassessed targets.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "dossier/claims.json"
+        ],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-05B"
+        ],
+        "remaining_work": "Produce and independently review profile derivatives in ECO-WP-05B / ECO-WP-GATE-W1."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ID-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "partial",
+        "claim": "Four InstanceState64 ontogenetic variants (sapling, pole, mature, veteran) inventoried with parameter bounds.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "dossier/claims.json"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl"
+        ],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-05B"
+        ],
+        "remaining_work": "Implement and verify stage-specific geometry variants in .vibe/.10d."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ID-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ID-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ID-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "partial",
+        "claim": "Authoritative biodiversity sources (EUCLID, PlantNET NSW, APNI/APC, ALA, GBIF, VicFlora, AusTraits, NSW BioNet, TERN) bookmarked and cited.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          ".synth/bookmarks.json",
+          "ontology/taxon.ttl"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [],
+        "remaining_work": "Verify individual field specimen evidence and complete domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "partial",
+        "claim": "Cross-registry taxonomic identifiers and non-substitution boundaries (E. albens, E. blakelyi, E. polyanthemos, E. microcarpa) reconciled.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "dist/taxon.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-sparql-taxon-verify"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [],
+        "remaining_work": "Obtain botanical domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "partial",
+        "claim": "Taxon and manifest RDF partitions compiled into isolated dist/taxon.q42 and dist/index.q42 volumes.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-q42-compile",
+          "ev-index-q42-compile"
+        ],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-05B"
+        ],
+        "remaining_work": "Integrate full .hmc resource graph partition in ECO-WP-05B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "satisfied",
+        "claim": "Turtle 1.1 ontologies parsed cleanly by synth_compile_q42 into sealed .q42 volumes and verified via query_sparql.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-q42-compile",
+          "ev-index-q42-compile",
+          "ev-sparql-taxon-verify",
+          "ev-sparql-index-verify"
+        ],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": ""
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "partial",
+        "claim": "Typed biophysical and allometric dimensions (pipe-model exponent 2.49, fork angle 42-64 deg, height 15-32 m, DBH 0.7-1.8 m, SLA 5.9 m2/kg, wood density 1050 kg/m3, E=15.4 GPa, P50=-4.6 MPa, nectar_sugar_mg_per_flower, elevation 100-900 m AHD) authored in ontology/taxon.ttl.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "dist/taxon.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-sparql-taxon-verify"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [],
+        "remaining_work": "Confirm domain review of AusTraits/EUCLID trait uncertainty bounds."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "partial",
+        "claim": "Anatomical semantics mapped to Plant Ontology PO:* terms and living_world_anatomy pin IDs across roots/lignotuber, yellow-brown box bark + bright yellow inner_phloem_cambium + smooth upper limbs, umbrella crown boughs, juvenile/adult foliage with distant intramarginal vein, 7-bud umbels with outer staminodes, and hemispherical-globose capsules.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "dist/taxon.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-sparql-taxon-verify"
+        ],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-05B"
+        ],
+        "remaining_work": "Bind PO:* semantics onto 3D .10d submeshes in ECO-WP-05B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "partial",
+        "claim": "Regional locality scope (NSW & Victoria Tablelands/Western Slopes Grassy Woodlands; 100-900 m AHD) recorded with explicit pending individual site boundary.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "README.md"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [],
+        "remaining_work": "Bind exact site/occurrence when field individual is selected."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "partial",
+        "claim": "Ecological relations (RO:0002081 Box-Gum Grassy Woodland co-occurrence, RO:0002444 ectomycorrhizae, RO:0002434 Regent Honeyeater Anthochaera phrygia, Swift Parrot Lathamus discolor, Squirrel Glider & Koala interactions) asserted in ontology/taxon.ttl.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "dist/taxon.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-sparql-taxon-verify"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [],
+        "remaining_work": "Complete domain review of ecological interactions."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-09",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "partial",
+        "claim": "Reproductive phenology (profuse 7-bud axillary umbels, conical-beaked opercula, outer staminodes, high melliferous nectar yield, hemispherical-globose capsules with 4-5 enclosed valves) and lignotuber/epicormic resilience authored.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "dist/taxon.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-sparql-taxon-verify"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [],
+        "remaining_work": "Complete domain review and seasonal state binding in ECO-WP-05B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-10",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "partial",
+        "claim": "SPC commons governance, CC-BY-4.0 dataset license, Wiradjuri/Ngunnawal/Kamilaroi/Dja Dja Wurrung/Taungurung/Yorta Yorta Country provenance, and Local Contexts TK/BC notice placeholders documented.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          ".synth/bookmarks.json"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl"
+        ],
+        "review_refs": [
+          "rev-rights-pending"
+        ],
+        "blocked_by": [],
+        "remaining_work": "Complete rights and Indigenous custodianship consultation review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-11",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "partial",
+        "claim": "Epistemic distinction between sourced taxon reference traits, modeled FSPM/melliferous parameters, and unassessed individual occurrence preserved in ontology/taxon.ttl and dossier/claims.json.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "dossier/claims.json"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [],
+        "remaining_work": "Extend distinction to rendered plates once ECO-WP-05B executes."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-12",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Required for Eucalyptus melliodora flora deliverable ledger.",
+        "applicability_authority_ref": "ECO-WP-05A",
+        "claim_status": "satisfied",
+        "claim": "Executed and verified query_sparql queries against sealed dist/taxon.q42 (451 triples) and dist/index.q42 (100 triples).",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-sparql-taxon-verify",
+          "ev-sparql-index-verify"
+        ],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": ""
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-09",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-10",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-09",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-10",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-09",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-09",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-10",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-09",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-10",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-09",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-10",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-11",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-12",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-09",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-10",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-11",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-12",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-13",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-14",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-09",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-10",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-11",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-12",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MICRO-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MICRO-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MICRO-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MICRO-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MICRO-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MICRO-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ENV-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ENV-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ENV-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ENV-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ENV-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ENV-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "HUM-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "HUM-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "HUM-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "HUM-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "HUM-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "HUM-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "AUD-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "AUD-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "AUD-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "AUD-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "AUD-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "AUD-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-09",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-10",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-11",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-12",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-01",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-02",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-03",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-04",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-05",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-06",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-07",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-08",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-09",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-10",
+      "assessment": {
+        "applicability": "unassessed",
+        "applicability_rationale": "",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Unassessed: populate applicable inventories, deliver and evidence this requirement."
+      },
+      "cases": []
+    }
+  ],
+  "evidence_index": [
+    {
+      "id": "ev-taxon-ttl",
+      "kind": "source_inspection",
+      "artifact_refs": [
+        "ontology/taxon.ttl"
+      ],
+      "input_refs": [
+        ".synth/bookmarks.json"
+      ],
+      "method_ref": "authored_turtle_with_sha256",
+      "result": "Authored ontology/taxon.ttl covering Eucalyptus melliodora taxon concept, PO anatomy, pipe-model allometry, InstanceState64 stages, RO interactions, and SE Australian Country provenance.",
+      "status": "passed",
+      "location": "C:\\github\\eco-intent\\eucalyptus-melliodora\\ontology\\taxon.ttl",
+      "content_sha256": "f16e485f62cdbfe4dd03dc2a7dc5045a7e741ce40d819713530d865cc12580e9",
+      "issued_by": "species-ontology-researcher",
+      "at": "2026-11-18T06:37:00Z",
+      "scope": "ECO-WP-05A taxon ontology"
+    },
+    {
+      "id": "ev-index-ttl",
+      "kind": "source_inspection",
+      "artifact_refs": [
+        "ontology/index.ttl"
+      ],
+      "input_refs": [
+        "ontology/taxon.ttl"
+      ],
+      "method_ref": "authored_dcat_manifest_with_sha256",
+      "result": "Authored ontology/index.ttl DCAT dataset and distribution manifest distinguishing authored/compiled ECO-WP-05A files from planned ECO-WP-05B targets.",
+      "status": "passed",
+      "location": "C:\\github\\eco-intent\\eucalyptus-melliodora\\ontology\\index.ttl",
+      "content_sha256": "86cdcea745981bcab17815f8b0cb1cf1bcb87c272c40358280ac2c5641dfb652",
+      "issued_by": "species-ontology-researcher",
+      "at": "2026-11-18T06:37:00Z",
+      "scope": "ECO-WP-05A dataset manifest"
+    },
+    {
+      "id": "ev-taxon-q42-compile",
+      "kind": "build",
+      "artifact_refs": [
+        "dist/taxon.q42"
+      ],
+      "input_refs": [
+        "ontology/taxon.ttl"
+      ],
+      "method_ref": "mcp_synth_synth_compile_q42",
+      "result": "Compiled ontology/taxon.ttl into sealed .q42 (451 quins, 457 lex terms, ingest_to_graph=false).",
+      "status": "passed",
+      "location": "C:\\github\\eco-intent\\eucalyptus-melliodora\\dist\\taxon.q42",
+      "content_sha256": "b61dc5cc0d84ca87e777d7d34555dc2c6229453890abe58dee9fa9a32710185d",
+      "issued_by": "synth_compile_q42",
+      "at": "2026-11-18T06:37:00Z",
+      "scope": "Sealed taxon ontology volume"
+    },
+    {
+      "id": "ev-index-q42-compile",
+      "kind": "build",
+      "artifact_refs": [
+        "dist/index.q42"
+      ],
+      "input_refs": [
+        "ontology/index.ttl"
+      ],
+      "method_ref": "mcp_synth_synth_compile_q42",
+      "result": "Compiled ontology/index.ttl into sealed .q42 (100 quins, 93 lex terms, ingest_to_graph=false).",
+      "status": "passed",
+      "location": "C:\\github\\eco-intent\\eucalyptus-melliodora\\dist\\index.q42",
+      "content_sha256": "c8d0323db28541804db63ab349c712aeadcfaf4671224d387d07bac10bcb7e06",
+      "issued_by": "synth_compile_q42",
+      "at": "2026-11-18T06:37:00Z",
+      "scope": "Sealed dataset index volume"
+    },
+    {
+      "id": "ev-sparql-taxon-verify",
+      "kind": "graph_reconciliation",
+      "artifact_refs": [
+        "dist/taxon.q42"
+      ],
+      "input_refs": [
+        "dist/taxon.q42"
+      ],
+      "method_ref": "synth:query_sparql",
+      "result": "Verified 451/451 triples via query_sparql on dist/taxon.q42 (88 trait triples, 157 organ triples, 45 stage triples, did:q42 equivalence and 6 custodial Countries confirmed).",
+      "status": "passed",
+      "location": "C:\\github\\eco-intent\\eucalyptus-melliodora\\dist\\taxon.q42",
+      "content_sha256": "b61dc5cc0d84ca87e777d7d34555dc2c6229453890abe58dee9fa9a32710185d",
+      "issued_by": "species-ontology-researcher",
+      "at": "2026-11-18T06:37:00Z",
+      "scope": "SPARQL verification of taxon.q42"
+    },
+    {
+      "id": "ev-sparql-index-verify",
+      "kind": "graph_reconciliation",
+      "artifact_refs": [
+        "dist/index.q42"
+      ],
+      "input_refs": [
+        "dist/index.q42"
+      ],
+      "method_ref": "synth:query_sparql",
+      "result": "Verified 100/100 triples via query_sparql on dist/index.q42 (13 DCAT hasPart distributions and catalogue SHA-256 confirmed).",
+      "status": "passed",
+      "location": "C:\\github\\eco-intent\\eucalyptus-melliodora\\dist\\index.q42",
+      "content_sha256": "c8d0323db28541804db63ab349c712aeadcfaf4671224d387d07bac10bcb7e06",
+      "issued_by": "species-ontology-researcher",
+      "at": "2026-11-18T06:37:00Z",
+      "scope": "SPARQL verification of index.q42"
+    },
+    {
+      "id": "ev-vibe-cad-source",
+      "kind": "build",
+      "artifact_refs": [
+        "source/eucalyptus-melliodora.vibe"
+      ],
+      "input_refs": [
+        "ontology/taxon.ttl",
+        "dist/taxon.q42"
+      ],
+      "method_ref": "multi-station-cubic-loft-cad",
+      "result": "Authored 337-part semantic PO:* CAD source (1,535 lines): 5-order canopy branch graph (3 leaders + 6 primary boughs -> 33 secondary limbs -> 69 tertiary branchlets -> 35 quaternary twigs; 2,538 pendulous falcate leaf blades in 3 layers; 406 florets) + canopy-commensurate 5-order subterranean root-base (lignotuber PO:0025523 y=+0.35..-0.85m, taproot -4.80m, 8 lateral structural roots r=6.6..9.2m, 16 deep sinkers, 24 secondary roots, 28 tertiary feeder fans, 28 absorptive rootlets) + 16 interlocking 3D mycelial hyphal cords & 148 ectomycorrhizal Hartig-net mantles coupled to .m64 strata and rhizosphere EMF waveguide.",
+      "status": "passed",
+      "location": "C:\\github\\eco-intent\\eucalyptus-melliodora\\source\\eucalyptus-melliodora.vibe",
+      "content_sha256": "8577265ae9eb584f80c03faee8085ca0262e8d13e798727e95f3fd87bd6ea392",
+      "issued_by": "botanical-cad-producer",
+      "at": "2026-11-18T11:43:28Z",
+      "scope": "Native editable .vibe botanical CAD source"
+    },
+    {
+      "id": "ev-actuation-vibe-eval",
+      "kind": "simulation",
+      "artifact_refs": [
+        "source/actuation.vibe"
+      ],
+      "input_refs": [
+        "ontology/taxon.ttl"
+      ],
+      "method_ref": "mcp_synth:vibe_check+vibe_eval",
+      "result": "vibe_check valid=true (0 errors); vibe_eval mature_ontogeny (stage=mature, height_m=23.87, dbh_m=1.21, crown_radius_m=8.56, pipe_model_exponent=2.49), spring_nectar_flow (blossom_intensity=0.964, nectar_sugar_mg_per_flower=5.3452), and rhizosphere_response (root_plate_radius_m=6.93, deep_sinker_depth_m=3.76, emf_spike_hz=13.8844, mycelial_membrane_mv=-66.718, photosynthate_c_exudate_g_m2_day=4.1376, windthrow_safety_factor=10.438, hydraulic_lift_l_day=34.73).",
+      "status": "passed",
+      "location": "C:\\github\\eco-intent\\eucalyptus-melliodora\\source\\actuation.vibe",
+      "content_sha256": "9d392c3857f2a4dfa01c13b7b7d22076cb7cddf0fd8bad024c4ddb44f3a64efe",
+      "issued_by": "botanical-cad-producer",
+      "at": "2026-11-18T11:10:49Z",
+      "scope": "InstanceState64 ontogeny, nectar-flow phenology, rhizosphere root-mycelium EMF/exudate environmental coupling, wind harmonics & lignotuber resprouting"
+    },
+    {
+      "id": "ev-hmc-production",
+      "kind": "build",
+      "artifact_refs": [
+        "dist/eucalyptus-melliodora.hmc",
+        "dist/eucalyptus-melliodora.10d",
+        "dist/eucalyptus-melliodora-pbr.10d",
+        "dist/eucalyptus-melliodora-substrate.m64",
+        "dist/eucalyptus-melliodora-field.emf",
+        "dist/receipt.json"
+      ],
+      "input_refs": [
+        "source/eucalyptus-melliodora.vibe"
+      ],
+      "method_ref": "synth.exe produce --profile files --quality-profile production16",
+      "result": "Sealed HMC r4 (38292317 bytes, sha256=57a53a0ccd037edb0ba9c6a99d3c8a8e3954485026f57a7b9097f312803b0208); 10 packaged resources including .10d, -pbr.10d, -substrate.m64, -field.emf (3.5-38 Hz rhizosphere mycelial EMF waveguide + PAR/NIR canopy), PBR textures, and anchored root-plate XPBD wind island.",
+      "status": "passed",
+      "location": "C:\\github\\eco-intent\\eucalyptus-melliodora\\dist\\eucalyptus-melliodora.hmc",
+      "content_sha256": "57a53a0ccd037edb0ba9c6a99d3c8a8e3954485026f57a7b9097f312803b0208",
+      "issued_by": "synth.exe",
+      "at": "2026-11-18T11:02:14Z",
+      "scope": "Full production16 HMC container packaging"
+    },
+    {
+      "id": "ev-strict-reopen",
+      "kind": "replay_verification",
+      "artifact_refs": [
+        "dist/eucalyptus-melliodora.hmc",
+        "dist/receipt.json"
+      ],
+      "input_refs": [
+        "dist/eucalyptus-melliodora.hmc"
+      ],
+      "method_ref": "synth.exe produce --reopen",
+      "result": "Bit-exact deterministic strict replay verified: reopened HMC sha256=57a53a0ccd037edb0ba9c6a99d3c8a8e3954485026f57a7b9097f312803b0208 matches primary HMC.",
+      "status": "passed",
+      "location": "C:\\github\\synth\\production\\intenteco-emel-05b-r4-reopen.hmc",
+      "content_sha256": "57a53a0ccd037edb0ba9c6a99d3c8a8e3954485026f57a7b9097f312803b0208",
+      "issued_by": "synth.exe",
+      "at": "2026-11-18T11:43:28Z",
+      "scope": "Strict HMC reopen determinism"
+    },
+    {
+      "id": "ev-native-10d-preview",
+      "kind": "visual_inspection",
+      "artifact_refs": [
+        "previews/front-view-assumed.png",
+        "previews/side-view-assumed.png",
+        "previews/three-quarter-view-assumed.png",
+        "previews/turnaround.png",
+        "previews/blueprint.svg",
+        "previews/spectral-slice.png",
+        "previews/review-receipt.json"
+      ],
+      "input_refs": [
+        "dist/eucalyptus-melliodora.10d"
+      ],
+      "method_ref": "synth.exe preview",
+      "result": "Native 2048x2048 orthographic PNGs rendered (210,868 triangles, 117,556 vertices, bounds_min=[-10.28, -4.8, -9.7], bounds_max=[9.38, 21.5, 9.31]); visually inspected for canopy-commensurate 5-order subterranean root plate + 3D cream-gold/amber-ochre ectomycorrhizal mycelial web, lignotuber, yellow inner phloem seams, box-to-smooth transition, 5-order branch graph, and 3-layer pendulous woodland crown.",
+      "status": "passed",
+      "location": "C:\\github\\eco-intent\\eucalyptus-melliodora\\previews\\review-receipt.json",
+      "content_sha256": "c6fe96708316a707c66dc3bf144d21aaab2149392348892f0ebd9dead174e113",
+      "issued_by": "synth.exe preview + botanical-cad-producer",
+      "at": "2026-11-18T11:43:28Z",
+      "scope": "Native .10d orthographic visual inspection"
+    }
+  ],
+  "review_index": [
+    {
+      "id": "rev-domain-pending",
+      "domain": "domain",
+      "reviewer": "species-quality-gate-reviewer / botanical-reviewer",
+      "reviewer_kind": "human",
+      "authority_ref": "ECO-WP-GATE-W1",
+      "decision": "pending",
+      "artifact_refs": [
+        "ontology/taxon.ttl",
+        "dist/taxon.q42"
+      ],
+      "evidence_refs": [
+        "ev-taxon-ttl",
+        "ev-sparql-taxon-verify"
+      ],
+      "scope": "Species key alignment (EUCLID/PlantNET/VicFlora) and grassy woodland site/individual referent binding",
+      "at": "2026-11-18T06:37:00Z",
+      "decision_record_ref": "pending_ECO-WP-GATE-W1"
+    },
+    {
+      "id": "rev-visual-pending",
+      "domain": "visual",
+      "reviewer": "species-quality-gate-reviewer",
+      "reviewer_kind": "agent",
+      "authority_ref": "ECO-WP-GATE-W1",
+      "decision": "pending",
+      "artifact_refs": [
+        "previews/front-view-assumed.png",
+        "previews/side-view-assumed.png",
+        "previews/three-quarter-view-assumed.png",
+        "previews/turnaround.png",
+        "previews/blueprint.svg",
+        "previews/spectral-slice.png",
+        "previews/review-receipt.json"
+      ],
+      "evidence_refs": [
+        "ev-native-10d-preview"
+      ],
+      "scope": "ECO-WP-GATE-W1 independent orthographic and diagnostic visual acceptance review",
+      "at": "2026-11-18T06:37:00Z",
+      "decision_record_ref": "pending_ECO-WP-GATE-W1"
+    },
+    {
+      "id": "rev-rights-pending",
+      "domain": "rights",
+      "reviewer": "ICIP / SPC Custodianship Reviewer",
+      "reviewer_kind": "human",
+      "authority_ref": "SPC / Local Contexts TK-BC",
+      "decision": "pending",
+      "artifact_refs": [
+        "ontology/taxon.ttl"
+      ],
+      "evidence_refs": [
+        "ev-taxon-ttl"
+      ],
+      "scope": "Wiradjuri, Ngunnawal, Kamilaroi/Gamilaraay, Dja Dja Wurrung, Taungurung, and Yorta Yorta Country attribution and Local Contexts notice review",
+      "at": "2026-11-18T06:37:00Z",
+      "decision_record_ref": "pending_custodian_consultation"
+    }
+  ],
+  "subject_specific_claims": [
+    {
+      "deliverable_id": "TREE-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Proposed flora acceptance case from biological-reference/tree-cases.md (2026-10-26).",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\tree-cases.md",
+        "claim_status": "partial",
+        "claim": "Working scope bound to Eucalyptus melliodora A.Cunn. ex Schauer across NSW & Victoria tablelands/slopes grassy woodlands (Critically Endangered White Box-Yellow Box-Blakely's Red Gum Grassy Woodland) with authoritative EUCLID, PlantNET, APNI/APC, GBIF, VicFlora, ALA, and vernacular mappings; non-substitution boundaries set against E. albens, E. blakelyi, E. polyanthemos, and E. microcarpa. Exact site and individual occurrence remain pending.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "2026-11-18T06:37:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "dossier/claims.json"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "site-individual-resolution"
+        ],
+        "remaining_work": "Resolve exact grassy woodland site/individual occurrence and obtain domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TREE-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Proposed flora acceptance case from biological-reference/tree-cases.md (2026-10-26).",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\tree-cases.md",
+        "claim_status": "partial",
+        "claim": "Taxonomic, anatomical, allometric, ecological, Country provenance, and DCAT manifest graph partitions compiled to dist/taxon.q42 and dist/index.q42 and reconciled with 337 named PO:* 3D CAD subparts in source/eucalyptus-melliodora.vibe and dist/eucalyptus-melliodora.hmc.",
+        "claimant": "botanical-cad-producer",
+        "evaluated_at": "2026-11-18T11:45:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42",
+          "source/eucalyptus-melliodora.vibe",
+          "dist/receipt.json"
+        ],
+        "evidence_refs": [
+          "ev-taxon-q42-compile",
+          "ev-index-q42-compile",
+          "ev-sparql-taxon-verify",
+          "ev-sparql-index-verify",
+          "ev-vibe-cad-source"
+        ],
+        "review_refs": [
+          "rev-domain-pending",
+          "rev-rights-pending",
+          "rev-visual-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-GATE-W1 domain, visual, and rights reviews."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TREE-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Proposed flora acceptance case from biological-reference/tree-cases.md (2026-10-26).",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\tree-cases.md",
+        "claim_status": "partial",
+        "claim": "Native editable .vibe CAD source authored in source/eucalyptus-melliodora.vibe (sha256=8577265ae9eb584f80c03faee8085ca0262e8d13e798727e95f3fd87bd6ea392, 337 semantic PO:* parts across 5-order canopy branch graph and 5-order root-mycelium graph) and actuation.vibe (sha256=9d392c3857f2a4dfa01c13b7b7d22076cb7cddf0fd8bad024c4ddb44f3a64efe).",
+        "claimant": "botanical-cad-producer",
+        "evaluated_at": "2026-11-18T11:45:00Z",
+        "artifact_refs": [
+          "source/eucalyptus-melliodora.vibe",
+          "source/actuation.vibe"
+        ],
+        "evidence_refs": [
+          "ev-vibe-cad-source",
+          "ev-actuation-vibe-eval"
+        ],
+        "review_refs": [
+          "rev-visual-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Verify independent edit round-trip under ECO-WP-GATE-W1."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TREE-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Proposed flora acceptance case from biological-reference/tree-cases.md (2026-10-26).",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\tree-cases.md",
+        "claim_status": "partial",
+        "claim": "InstanceState64 ontogenetic stages (sapling, pole, mature, veteran) and parameter bounds specified in ontology/taxon.ttl and implemented in source/actuation.vibe without asserting unmeasured chronological ages; mature woodland specimen realized in 3D CAD.",
+        "claimant": "botanical-cad-producer",
+        "evaluated_at": "2026-11-18T11:45:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "source/actuation.vibe",
+          "source/eucalyptus-melliodora.vibe"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-actuation-vibe-eval",
+          "ev-vibe-cad-source"
+        ],
+        "review_refs": [
+          "rev-visual-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Confirm stage-specific regime visual gate under ECO-WP-GATE-W1."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TREE-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Proposed flora acceptance case from biological-reference/tree-cases.md (2026-10-26).",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\tree-cases.md",
+        "claim_status": "partial",
+        "claim": "Juvenile coppice foliage (petiolate ovate-elliptic grey-green) and adult foliage (2,538 pendulous narrow-elliptical-to-falcate leaf blades in 3 distinct layers: 528 inner grey-green limb leaves, 1,380 mid-crown blue-green branchlet leaves, and 630 outer sage-green terminal twig leaves) authored in source/eucalyptus-melliodora.vibe and verified in previews/*.",
+        "claimant": "botanical-cad-producer",
+        "evaluated_at": "2026-11-18T11:45:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "source/eucalyptus-melliodora.vibe",
+          "previews/three-quarter-view-assumed.png"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-vibe-cad-source",
+          "ev-native-10d-preview"
+        ],
+        "review_refs": [
+          "rev-visual-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-GATE-W1 foliage inspection."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TREE-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Proposed flora acceptance case from biological-reference/tree-cases.md (2026-10-26).",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\tree-cases.md",
+        "claim_status": "partial",
+        "claim": "Canopy-commensurate 5-order subterranean root-base (lignotuber PO:0025523 y=+0.35..-0.85m, taproot -4.80m, 8 primary lateral roots r=6.6..9.2m, 16 deep sinkers, 24 secondary roots, 28 tertiary feeder fans, 28 absorptive rootlets, 16 interlocking 3D mycelial hyphal cords, 148 ectomycorrhizal mantles), concentric heartwood/sapwood/vascular cambium/yellow phloem/box-bark/smooth upper bole, 5-order canopy branch graph (33 sec, 69 tert, 35 quat), 406 7-flowered melliferous florets, buds, and gumnut capsules authored in 3D CAD.",
+        "claimant": "botanical-cad-producer",
+        "evaluated_at": "2026-11-18T11:45:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "source/eucalyptus-melliodora.vibe",
+          "previews/front-view-assumed.png",
+          "previews/side-view-assumed.png"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-vibe-cad-source",
+          "ev-native-10d-preview"
+        ],
+        "review_refs": [
+          "rev-visual-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-GATE-W1 organ diagnostic inspection."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TREE-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Proposed flora acceptance case from biological-reference/tree-cases.md (2026-10-26).",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\tree-cases.md",
+        "claim_status": "partial",
+        "claim": "Seasonal melliferous nectar-flow phenology (evaluate_nectar_flow_phenology) separated cleanly from InstanceState64 stress/damage states (drought_leaf_drop, fire_char_height, epicormic_sprout_factor) and coupled with evaluate_rhizosphere_mycelial_coupling (bio-electric EMF 3.5-38 Hz, C/P/glomalin exudates, deep sinker hydraulic lift, and post-fire carbon mobilization) in source/actuation.vibe and verified via vibe_check/vibe_eval.",
+        "claimant": "botanical-cad-producer",
+        "evaluated_at": "2026-11-18T11:45:00Z",
+        "artifact_refs": [
+          "source/actuation.vibe",
+          "ontology/taxon.ttl"
+        ],
+        "evidence_refs": [
+          "ev-actuation-vibe-eval"
+        ],
+        "review_refs": [
+          "rev-visual-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-GATE-W1 phenology/stress review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TREE-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Proposed flora acceptance case from biological-reference/tree-cases.md (2026-10-26).",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\tree-cases.md",
+        "claim_status": "partial",
+        "claim": "Hierarchical XPBD wind actuation (step_island_xpbd: fixed lignotuber inv_mass=0.0, 0.22-0.45 Hz boughs, 2.2-5.5 Hz weeping sprigs) compiled in source/eucalyptus-melliodora.vibe and source/actuation.vibe.",
+        "claimant": "botanical-cad-producer",
+        "evaluated_at": "2026-11-18T11:45:00Z",
+        "artifact_refs": [
+          "source/actuation.vibe",
+          "source/eucalyptus-melliodora.vibe",
+          "dist/receipt.json"
+        ],
+        "evidence_refs": [
+          "ev-actuation-vibe-eval",
+          "ev-hmc-production"
+        ],
+        "review_refs": [
+          "rev-visual-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-GATE-W1 UV/topology retention sign-off."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TREE-09",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Proposed flora acceptance case from biological-reference/tree-cases.md (2026-10-26).",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\tree-cases.md",
+        "claim_status": "partial",
+        "claim": "Complete production16 HMC compiled to dist/eucalyptus-melliodora.hmc (38292317 bytes, sha256=57a53a0ccd037edb0ba9c6a99d3c8a8e3954485026f57a7b9097f312803b0208) with bit-exact strict_replay_verified=true via synth.exe --reopen.",
+        "claimant": "botanical-cad-producer",
+        "evaluated_at": "2026-11-18T11:45:00Z",
+        "artifact_refs": [
+          "dist/eucalyptus-melliodora.hmc",
+          "dist/eucalyptus-melliodora.10d",
+          "dist/eucalyptus-melliodora-pbr.10d",
+          "dist/eucalyptus-melliodora-substrate.m64",
+          "dist/eucalyptus-melliodora-field.emf",
+          "dist/receipt.json"
+        ],
+        "evidence_refs": [
+          "ev-hmc-production",
+          "ev-strict-reopen"
+        ],
+        "review_refs": [
+          "rev-visual-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-GATE-W1 packaging gate."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TREE-10",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Proposed flora acceptance case from biological-reference/tree-cases.md (2026-10-26).",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\tree-cases.md",
+        "claim_status": "partial",
+        "claim": "Native 2048x2048 orthographic PNGs (front, side, three-quarter), turnaround.png, blueprint.svg, and spectral-slice.png rendered and visually inspected.",
+        "claimant": "botanical-cad-producer",
+        "evaluated_at": "2026-11-18T11:45:00Z",
+        "artifact_refs": [
+          "previews/front-view-assumed.png",
+          "previews/side-view-assumed.png",
+          "previews/three-quarter-view-assumed.png",
+          "previews/turnaround.png",
+          "previews/blueprint.svg",
+          "previews/spectral-slice.png",
+          "previews/review-receipt.json"
+        ],
+        "evidence_refs": [
+          "ev-native-10d-preview"
+        ],
+        "review_refs": [
+          "rev-visual-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete independent ECO-WP-GATE-W1 visual review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TREE-11",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Proposed flora acceptance case from biological-reference/tree-cases.md (2026-10-26).",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\tree-cases.md",
+        "claim_status": "partial",
+        "claim": "Canopy-commensurate 5-order subterranean root plate (8 primary laterals r=6.6..9.2m, 16 deep sinkers to -4.2m, 24 secondary laterals, 28 tertiary feeder fans, 28 absorptive rootlets, deep central taproot -4.80m), 16 interlocking 3D mycelial hyphal cords + 148 ectomycorrhizal mantles, fixed lignotuber/root-plate anchors (inv_mass=0.0), rhizosphere EMF waveguide (.emf), and 24x24 substrate .m64 strata compiled and visually verified.",
+        "claimant": "botanical-cad-producer",
+        "evaluated_at": "2026-11-18T11:45:00Z",
+        "artifact_refs": [
+          "source/eucalyptus-melliodora.vibe",
+          "dist/eucalyptus-melliodora-substrate.m64",
+          "dist/eucalyptus-melliodora-field.emf",
+          "previews/front-view-assumed.png",
+          "previews/turnaround.png"
+        ],
+        "evidence_refs": [
+          "ev-vibe-cad-source",
+          "ev-native-10d-preview"
+        ],
+        "review_refs": [
+          "rev-visual-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-GATE-W1 ground-contact & wind-stability sign-off."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TREE-12",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Proposed flora acceptance case from biological-reference/tree-cases.md (2026-10-26).",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\tree-cases.md",
+        "claim_status": "unassessed",
+        "claim": "Pending ECO-WP-05B film, open_world_game, and cartoon profile derivatives.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-05B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Derive and independently review all three target profiles."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TREE-13",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Proposed flora acceptance case from biological-reference/tree-cases.md (2026-10-26).",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\tree-cases.md",
+        "claim_status": "unassessed",
+        "claim": "Pending ECO-WP-05B native inspection and edit-round-trip verification.",
+        "claimant": "species-ontology-researcher",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-05B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Execute native query/edit/regenerate round-trip verification."
+      },
+      "cases": []
+    }
+  ],
+  "native_gate_report_ref": ""
+}

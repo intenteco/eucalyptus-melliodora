@@ -1,0 +1,374 @@
+import "vibe:0.3/nquin" as nquin;
+import "vibe:0.1/math" as math;
+requires [capability("capability.invoke")];
+
+// Eucalyptus melliodora A.Cunn. ex Schauer (Yellow Box)
+// Runtime Ontogeny, Seasonal Melliferous Phenology, Wind Harmonics & Lignotuber/Epicormic Actuation Script
+// Work-Packet: ECO-WP-05B | Reference: ontology/taxon.ttl (InstanceState64, PO:* organs, TREE-07/TREE-08)
+
+let actuation_parity = nquin.wire.compute_wire_parity([69, 109, 101, 108, 65]);
+
+pure fn clamp01(x: f64) -> f64 {
+    if x < 0.0 { return 0.0; }
+    if x > 1.0 { return 1.0; }
+    return x;
+}
+
+pure fn lerp(a: f64, b: f64, t: f64) -> f64 {
+    return a + (b - a) * clamp01(t);
+}
+
+// Ontogenetic regime classification from InstanceState64.ontogenetic_age_norm [0.00..1.00]
+pure fn classify_ontogenetic_stage(age_norm: f64) -> string {
+    let a = clamp01(age_norm);
+    if a < 0.15 { return "sapling"; }
+    if a < 0.45 { return "pole"; }
+    if a < 0.80 { return "mature"; }
+    return "veteran";
+}
+
+// Allometric evaluator for height (m), DBH (m), umbrella crown radius (m),
+// persistent box-bark stocking, ribbon decortication, hollow formation, and juvenile/adult foliage weights.
+pure fn evaluate_ontogeny(age_norm: f64, height_scale: f64, site_vigor: f64, drought_leaf_drop: f64) {
+    let a = clamp01(age_norm);
+    let h_scale = 0.75 + 0.50 * clamp01((height_scale - 0.75) / 0.50);
+    let vigor = 0.40 + 0.80 * clamp01((site_vigor - 0.40) / 0.80);
+    let d_drop = clamp01(drought_leaf_drop);
+    let stage = classify_ontogenetic_stage(a);
+
+    let height_m = if a < 0.15 {
+        lerp(0.6, 4.0, a / 0.15)
+    } else if a < 0.45 {
+        lerp(4.0, 15.0, (a - 0.15) / 0.30)
+    } else if a < 0.80 {
+        lerp(15.0, 26.5, (a - 0.45) / 0.35)
+    } else {
+        lerp(22.0, 32.0, (a - 0.80) / 0.20)
+    };
+
+    let dbh_m = if a < 0.15 {
+        lerp(0.02, 0.10, a / 0.15)
+    } else if a < 0.45 {
+        lerp(0.10, 0.48, (a - 0.15) / 0.30)
+    } else if a < 0.80 {
+        lerp(0.70, 1.38, (a - 0.45) / 0.35)
+    } else {
+        lerp(1.25, 1.80, (a - 0.80) / 0.20)
+    };
+
+    let crown_radius_m = if a < 0.15 {
+        lerp(0.40, 1.60, a / 0.15)
+    } else if a < 0.45 {
+        lerp(1.60, 4.80, (a - 0.15) / 0.30)
+    } else if a < 0.80 {
+        lerp(5.80, 9.60, (a - 0.45) / 0.35)
+    } else {
+        lerp(8.80, 11.20, (a - 0.80) / 0.20)
+    };
+
+    let lignotuber_swell = if a < 0.15 {
+        lerp(0.50, 0.88, a / 0.15)
+    } else if a < 0.45 {
+        lerp(0.88, 1.00, (a - 0.15) / 0.30)
+    } else if a < 0.80 {
+        1.00
+    } else {
+        1.22
+    };
+
+    let box_bark_stocking_height_m = if a < 0.15 {
+        0.0
+    } else if a < 0.45 {
+        lerp(0.4, 4.2, (a - 0.15) / 0.30)
+    } else if a < 0.80 {
+        lerp(4.2, 7.8, (a - 0.45) / 0.35)
+    } else {
+        lerp(7.2, 9.5, (a - 0.80) / 0.20)
+    };
+
+    let ribbon_shed_factor = if a < 0.15 {
+        0.0
+    } else if a < 0.45 {
+        lerp(0.10, 0.45, (a - 0.15) / 0.30)
+    } else if a < 0.80 {
+        lerp(0.55, 0.90, (a - 0.45) / 0.35)
+    } else {
+        1.0
+    };
+
+    let hollow_bearing_factor = if a < 0.45 {
+        0.0
+    } else if a < 0.80 {
+        lerp(0.08, 0.40, (a - 0.45) / 0.35)
+    } else {
+        lerp(0.60, 1.00, (a - 0.80) / 0.20)
+    };
+
+    let juvenile_foliage_weight = if a < 0.15 {
+        1.0
+    } else if a < 0.45 {
+        lerp(0.80, 0.15, (a - 0.15) / 0.30)
+    } else if a < 0.80 {
+        0.06
+    } else {
+        lerp(0.10, 0.24, (a - 0.80) / 0.20)
+    };
+
+    let adult_foliage_weight = if a < 0.15 {
+        0.0
+    } else if a < 0.45 {
+        lerp(0.20, 0.90, (a - 0.15) / 0.30)
+    } else if a < 0.80 {
+        lerp(0.94, 1.00, (a - 0.45) / 0.35) * (1.0 - 0.48 * d_drop)
+    } else {
+        lerp(0.92, 0.80, (a - 0.80) / 0.20) * (1.0 - 0.48 * d_drop)
+    };
+
+    return {
+        stage: stage,
+        age_norm: a,
+        height_m: height_m * h_scale,
+        dbh_m: dbh_m * (0.84 + 0.16 * clamp01(site_vigor)),
+        crown_radius_m: crown_radius_m * (0.75 + 0.25 * vigor),
+        lignotuber_swell: lignotuber_swell,
+        box_bark_stocking_height_m: box_bark_stocking_height_m,
+        ribbon_shed_factor: ribbon_shed_factor,
+        hollow_bearing: a >= 0.80,
+        hollow_bearing_factor: hollow_bearing_factor,
+        juvenile_foliage_weight: juvenile_foliage_weight,
+        adult_foliage_weight: adult_foliage_weight,
+        pipe_model_exponent: 2.49
+    };
+}
+
+// Seasonal phenology & melliferous nectar-flow evaluator (strictly separated from InstanceState64 stress/damage, per TREE-07)
+// Anthesis peaks across variable spring-summer (August-February, day_of_year ~ 213..365 and 1..59).
+pure fn evaluate_nectar_flow_phenology(day_of_year: f64, ontogenetic_age_norm: f64, site_vigor: f64) {
+    let two_pi = 6.283185307179586;
+    let a = clamp01(ontogenetic_age_norm);
+    let vigor = clamp01(site_vigor);
+    let maturity_gate = if a < 0.25 { 0.0 } else if a < 0.45 { lerp(0.0, 0.55, (a - 0.25) / 0.20) } else { 1.0 };
+
+    // Peak anthesis centered around late spring / early summer (DOY ~ 325, late Nov)
+    let phase_rad = two_pi * ((day_of_year - 325.0) / 365.0);
+    let seasonal_floral_wave = clamp01(0.50 + 0.55 * math.cos(phase_rad));
+    let blossom_intensity = maturity_gate * seasonal_floral_wave * (0.55 + 0.45 * vigor);
+    let bud_intensity = maturity_gate * clamp01(0.50 + 0.50 * math.cos(phase_rad + 1.15));
+    let capsule_retention = maturity_gate * (0.45 + 0.45 * clamp01(0.50 - 0.50 * math.cos(phase_rad)));
+
+    // Honey-scented nectar output (1.2 - 5.5 mg sugar / flower / 24h, nominal 2.8)
+    let nectar_sugar_mg_per_flower = (1.2 + 4.3 * blossom_intensity) * maturity_gate;
+
+    let phenophase = if blossom_intensity >= 0.55 {
+        "peak_melliferous_anthesis"
+    } else if bud_intensity >= 0.50 {
+        "conical_bud_umbel_maturation"
+    } else {
+        "woody_capsule_seed_retention"
+    };
+
+    return {
+        phenophase: phenophase,
+        blossom_intensity: blossom_intensity,
+        bud_intensity: bud_intensity,
+        capsule_retention: capsule_retention,
+        nectar_sugar_mg_per_flower: nectar_sugar_mg_per_flower
+    };
+}
+
+// Hierarchical biomechanical wind harmonics (E = 15.4 GPa, rho = 1050 kg/m3)
+// - Primary spreading woodland boughs sway at 0.22 - 0.45 Hz
+// - Pendulous falcate leaf sprigs flutter at 2.2 - 5.5 Hz
+pure fn evaluate_wind_harmonics(wind_speed_ms: f64, wind_bias: f64, time_s: f64) {
+    let two_pi = 6.283185307179586;
+    let w = clamp01(wind_speed_ms / 18.0);
+    let gust_envelope = 0.68 + 0.32 * (0.5 + 0.5 * math.sin(two_pi * 0.16 * time_s));
+    let load = (wind_speed_ms / 12.0) * (0.6 + 0.4 * clamp01(wind_bias)) * gust_envelope;
+    let bough_sway = w * (0.34 * math.sin(two_pi * 0.32 * time_s) + 0.09 * math.sin(two_pi * 0.72 * time_s + 0.4));
+    let sprig_flutter = w * (0.18 * math.sin(two_pi * 3.8 * time_s + 0.9) + 0.06 * math.cos(two_pi * 5.2 * time_s));
+    return {
+        bole_sway_hz: 0.16,
+        primary_bough_hz: 0.32,
+        secondary_limb_hz: 0.72,
+        tertiary_branchlet_hz: 1.55,
+        weeping_sprig_flutter_hz: 3.8,
+        bole_deflection_rad: 0.014 * load,
+        bough_amplitude_rad: 0.060 * load + 0.16 * bough_sway,
+        branchlet_amplitude_rad: 0.15 * load,
+        leaf_flutter_amplitude_rad: 0.34 * load + 0.42 * sprig_flutter,
+        damping_ratio: 0.16,
+        time_s: time_s
+    };
+}
+
+// Drought & post-fire lignotuber / epicormic resprouting state machine (P50 = -4.6 MPa)
+pure fn step_resprout_state_machine(
+    fire_char_height: f64,
+    epicormic_sprout_factor: f64,
+    recovery_days: f64,
+    xylem_water_potential_mpa: f64
+) {
+    let char_norm = clamp01(fire_char_height);
+    let sprout = clamp01(epicormic_sprout_factor);
+    let cavitation_risk = xylem_water_potential_mpa <= -4.6;
+
+    let state = if char_norm < 0.08 && sprout < 0.05 {
+        "dormant_lignotuber_and_inner_bark"
+    } else if recovery_days < 24.0 {
+        "thermal_or_drought_meristem_activation"
+    } else if recovery_days < 210.0 {
+        "lignotuber_coppice_and_epicormic_flush"
+    } else {
+        "woodland_crown_reestablishment"
+    };
+
+    let lignotuber_coppice_flush = if char_norm < 0.08 && sprout < 0.05 {
+        0.04
+    } else if recovery_days < 24.0 {
+        lerp(0.10, 0.45, recovery_days / 24.0)
+    } else if recovery_days < 210.0 {
+        lerp(0.45, 0.95, (recovery_days - 24.0) / 186.0)
+    } else {
+        lerp(0.90, 0.35, (recovery_days - 210.0) / 520.0)
+    };
+
+    let bole_epicormic_flush = if char_norm < 0.08 && sprout < 0.05 {
+        0.0
+    } else if recovery_days < 24.0 {
+        lerp(0.0, 0.22, recovery_days / 24.0) * (0.5 + 0.5 * sprout)
+    } else if recovery_days < 210.0 {
+        lerp(0.25, 0.92, (recovery_days - 24.0) / 186.0) * (0.5 + 0.5 * sprout)
+    } else {
+        lerp(0.88, 0.40, (recovery_days - 210.0) / 520.0)
+    };
+
+    return {
+        state: state,
+        lignotuber_coppice_flush: lignotuber_coppice_flush,
+        bole_epicormic_flush: bole_epicormic_flush,
+        xylem_cavitation_risk: cavitation_risk
+    };
+}
+
+// Rhizosphere root-mycelium EMF waveguide, chemical exudate & environmental pressure coupling (ECO-WP-05B r4)
+// Couples 8 wide-spreading structural laterals + 16 deep sinkers + ectomycorrhizal hyphal web to:
+// 1) Bio-electric EMF spike waveguide (0.1 - 50 Hz) & allelochemical stress signaling
+// 2) Root exudate chemistry (photosynthate C, mycorrhizal P uptake, glomalin stabilization)
+// 3) Environmental pressures: wind overturning anchorage, drought sinker hydraulic lift, and post-fire carbon mobilization
+pure fn evaluate_rhizosphere_mycelial_coupling(
+    age_norm: f64,
+    site_vigor: f64,
+    wind_bias: f64,
+    drought_leaf_drop: f64,
+    fire_char_height: f64,
+    epicormic_sprout_factor: f64,
+    wind_speed_ms: f64
+) {
+    let a = clamp01(age_norm);
+    let vigor = clamp01(site_vigor);
+    let wind_b = clamp01(wind_bias);
+    let drought = clamp01(drought_leaf_drop);
+    let fire = clamp01(fire_char_height);
+    let sprout = clamp01(epicormic_sprout_factor);
+
+    let root_plate_radius_m = lerp(1.4, 9.2, a) * (0.85 + 0.15 * vigor);
+    let deep_sinker_depth_m = lerp(1.1, 4.8, a);
+
+    // Bio-electric action potential spikes (0.1 - 50 Hz) rise under drought, wind shear, and fire stress
+    let stress_load = clamp01(0.35 * drought + 0.35 * fire + 0.30 * wind_b);
+    let emf_spike_hz = 2.4 + 39.6 * stress_load + 6.5 * vigor;
+    let mycelial_membrane_mv = -72.0 + 38.0 * stress_load;
+    let rhizosphere_conductivity_s_m = 0.055 + 0.042 * vigor * (1.0 - 0.35 * drought);
+
+    // Biochemical exudate fluxes (carbon allocation, ectomycorrhizal P transfer, glomalin soil carbon, allelochemicals)
+    let photosynthate_c_exudate_g_m2_day = 4.8 * vigor * (1.0 - 0.40 * drought) * (1.0 - 0.50 * fire);
+    let mycorrhizal_p_uptake_mg_kg_day = 1.65 * vigor * (0.65 + 0.35 * clamp01(1.0 - drought));
+    let glomalin_soil_carbon_mg_g = lerp(0.8, 3.4, a) * vigor;
+    let allelochemical_alarm_index = clamp01(0.15 + 0.55 * fire + 0.30 * drought);
+
+    // Mechanical root-plate anchorage against wind overturning moment
+    let overturning_moment_knm = 2.8 * wind_speed_ms * wind_speed_ms * (0.6 + 0.4 * wind_b) * lerp(0.15, 1.0, a);
+    let root_anchorage_capacity_knm = 68.0 * (root_plate_radius_m * root_plate_radius_m) * 0.14 + 45.0 * deep_sinker_depth_m;
+    let windthrow_safety_factor = root_anchorage_capacity_knm / (overturning_moment_knm + 1.0);
+
+    // Hydraulic lift by 16 deep sinkers (-2.2..-4.8 m) buffering leaf-water potential against drought drop
+    let hydraulic_lift_l_day = 34.0 * deep_sinker_depth_m * (0.25 + 0.75 * drought) * vigor;
+    let buffered_xylem_mpa = -1.6 - 2.4 * drought + 0.55 * clamp01(hydraulic_lift_l_day / 160.0);
+
+    // Mycelial + lignotuber carbon remobilization supporting post-fire epicormic flush
+    let mycelial_carbon_remobilization = clamp01(0.12 + 0.65 * fire + 0.25 * sprout) * (0.6 + 0.4 * vigor);
+
+    return {
+        root_plate_radius_m: root_plate_radius_m,
+        deep_sinker_depth_m: deep_sinker_depth_m,
+        emf_spike_hz: emf_spike_hz,
+        mycelial_membrane_mv: mycelial_membrane_mv,
+        rhizosphere_conductivity_s_m: rhizosphere_conductivity_s_m,
+        photosynthate_c_exudate_g_m2_day: photosynthate_c_exudate_g_m2_day,
+        mycorrhizal_p_uptake_mg_kg_day: mycorrhizal_p_uptake_mg_kg_day,
+        glomalin_soil_carbon_mg_g: glomalin_soil_carbon_mg_g,
+        allelochemical_alarm_index: allelochemical_alarm_index,
+        overturning_moment_knm: overturning_moment_knm,
+        root_anchorage_capacity_knm: root_anchorage_capacity_knm,
+        windthrow_safety_factor: windthrow_safety_factor,
+        hydraulic_lift_l_day: hydraulic_lift_l_day,
+        buffered_xylem_mpa: buffered_xylem_mpa,
+        mycelial_carbon_remobilization: mycelial_carbon_remobilization
+    };
+}
+
+let default_instance_state64 = {
+    seed: 20261118,
+    ontogenetic_age_norm: 0.72,
+    height_scale: 1.0,
+    site_vigor: 0.92,
+    wind_prevailing_bias: 0.30,
+    drought_leaf_drop: 0.06,
+    fire_char_height: 0.08,
+    epicormic_sprout_factor: 0.18
+};
+
+let mature_ontogeny = evaluate_ontogeny(
+    default_instance_state64.ontogenetic_age_norm,
+    default_instance_state64.height_scale,
+    default_instance_state64.site_vigor,
+    default_instance_state64.drought_leaf_drop
+);
+let spring_nectar_flow = evaluate_nectar_flow_phenology(325.0, default_instance_state64.ontogenetic_age_norm, default_instance_state64.site_vigor);
+let woodland_wind = evaluate_wind_harmonics(6.2, default_instance_state64.wind_prevailing_bias, 1.40);
+let rhizosphere_response = evaluate_rhizosphere_mycelial_coupling(
+    default_instance_state64.ontogenetic_age_norm,
+    default_instance_state64.site_vigor,
+    default_instance_state64.wind_prevailing_bias,
+    default_instance_state64.drought_leaf_drop,
+    default_instance_state64.fire_char_height,
+    default_instance_state64.epicormic_sprout_factor,
+    6.2
+);
+let lignotuber_recovery = step_resprout_state_machine(
+    default_instance_state64.fire_char_height,
+    default_instance_state64.epicormic_sprout_factor,
+    120.0,
+    rhizosphere_response.buffered_xylem_mpa
+);
+
+let xpbd_tick = capability.invoke("hypermedia.kinetics.step_island_xpbd", {
+    bodies: [
+        { id: "lignotuber_anchor", position: [0.0, -0.20, 0.0], velocity: [0.0, 0.0, 0.0], radius: 1.35, inv_mass: 0.0 },
+        { id: "lateral_root_plate_east", position: [6.8, -0.55, 0.6], velocity: [0.0, 0.0, 0.0], radius: 0.90, inv_mass: 0.0 },
+        { id: "lateral_root_plate_west", position: [-6.6, -0.55, -0.5], velocity: [0.0, 0.0, 0.0], radius: 0.90, inv_mass: 0.0 },
+        { id: "primary_bough_sway", position: [7.2, 12.2, -0.2], velocity: [woodland_wind.bough_amplitude_rad, 0.02, -0.08], radius: 0.24, inv_mass: 0.60 },
+        { id: "weeping_sprig_flutter", position: [5.4, 19.8, 2.5], velocity: [woodland_wind.leaf_flutter_amplitude_rad, -0.04, 0.12], radius: 0.85, inv_mass: 1.05 }
+    ],
+    area_override: {
+        bounds_min: [-14.0, -5.0, -14.0],
+        bounds_max: [14.0, 26.0, 14.0],
+        gravity: [0.0, -9.81, 0.0],
+        linear_damping: 0.16,
+        wind: [5.2, 0.3, -2.0]
+    },
+    dt: 0.015625,
+    steps: 4,
+    substeps: 4,
+    ground_y: 0.0
+});

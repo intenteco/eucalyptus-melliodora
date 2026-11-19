@@ -1,0 +1,12 @@
+{
+  "schema": "synth.project/v1",
+  "name": "eucalyptus-melliodora",
+  "brief": "Eucalyptus melliodora A.Cunn. ex Schauer (Yellow Box) — South-Eastern Australian grassy woodland keystone flora ontology, allometric/biophysical traits, biocultural Country provenance, and Hypermedia (.hmc) production repository (Work-Packet ECO-WP-05A).",
+  "sources": [
+    "ontology",
+    "source",
+    "dossier"
+  ],
+  "working": "previews",
+  "delivered": "dist"
+}

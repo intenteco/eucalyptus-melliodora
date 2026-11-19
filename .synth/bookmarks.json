@@ -1,0 +1,125 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "euclid-eucalyptus-melliodora",
+      "url": "https://apps.lucidcentral.org/euclid/text/entities/eucalyptus_melliodora.htm",
+      "kind": "page",
+      "title": "EUCLID — Eucalyptus melliodora",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983611,
+      "updated_at": 1794983611
+    },
+    {
+      "id": "plantnet-nsw-eucalyptus-melliodora",
+      "url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Eucalyptus~melliodora&page=nswfl",
+      "kind": "page",
+      "title": "PlantNET NSW Flora Online — Eucalyptus melliodora",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983611,
+      "updated_at": 1794983611
+    },
+    {
+      "id": "apni-name-eucalyptus-melliodora",
+      "url": "https://id.biodiversity.org.au/name/apni/99652",
+      "kind": "page",
+      "title": "APNI Name — Eucalyptus melliodora A.Cunn. ex Schauer (99652)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983611,
+      "updated_at": 1794983611
+    },
+    {
+      "id": "apni-apc-node-eucalyptus-melliodora",
+      "url": "https://id.biodiversity.org.au/node/apni/5294597",
+      "kind": "page",
+      "title": "APNI / APC Node — Eucalyptus melliodora A.Cunn. ex Schauer (5294597)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983611,
+      "updated_at": 1794983611
+    },
+    {
+      "id": "ala-eucalyptus-melliodora",
+      "url": "https://bie.ala.org.au/species/https%3A/id.biodiversity.org.au/node/apni/5294597",
+      "kind": "page",
+      "title": "Atlas of Living Australia (ALA) — Eucalyptus melliodora",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983611,
+      "updated_at": 1794983611
+    },
+    {
+      "id": "ala-api",
+      "url": "https://api.ala.org.au",
+      "kind": "page",
+      "title": "Atlas of Living Australia APIs",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983611,
+      "updated_at": 1794983611
+    },
+    {
+      "id": "gbif-eucalyptus-melliodora",
+      "url": "https://www.gbif.org/species/3176794",
+      "kind": "page",
+      "title": "GBIF Backbone Taxonomy — Eucalyptus melliodora A.Cunn. ex Schauer (3176794)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983611,
+      "updated_at": 1794983611
+    },
+    {
+      "id": "vicflora-eucalyptus-melliodora",
+      "url": "https://vicflora.rbg.vic.gov.au/flora/taxon/88981ca8-2834-4c0a-a06f-5b82401971c5",
+      "kind": "page",
+      "title": "VicFlora — Eucalyptus melliodora",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983611,
+      "updated_at": 1794983611
+    },
+    {
+      "id": "austraits-portal",
+      "url": "https://austraits.org",
+      "kind": "page",
+      "title": "AusTraits Plant Trait Database",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983611,
+      "updated_at": 1794983611
+    },
+    {
+      "id": "nsw-bionet-atlas",
+      "url": "https://www.environment.nsw.gov.au/topics/animals-and-plants/biodiversity/nsw-bionet",
+      "kind": "page",
+      "title": "NSW BioNet Atlas",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983611,
+      "updated_at": 1794983611
+    },
+    {
+      "id": "tern-ontology",
+      "url": "https://w3id.org/tern",
+      "kind": "page",
+      "title": "TERN Ecological Ontology",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983611,
+      "updated_at": 1794983611
+    },
+    {
+      "id": "local-contexts-tk-bc",
+      "url": "https://localcontexts.org/labels/traditional-knowledge-labels/",
+      "kind": "page",
+      "title": "Local Contexts Traditional Knowledge (TK) & Biocultural (BC) Labels",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794983611,
+      "updated_at": 1794983611
+    }
+  ]
+}

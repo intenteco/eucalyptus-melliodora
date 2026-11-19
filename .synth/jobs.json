@@ -1,0 +1,41 @@
+{
+  "schema": "synth.jobs/v1",
+  "items": [
+    {
+      "id": "emel-taxon-ttl",
+      "kind": "compile",
+      "title": "Eucalyptus melliodora taxon Turtle -> .q42",
+      "source_path": "eco-intent/eucalyptus-melliodora/ontology/taxon.ttl",
+      "out_q42": "intenteco-emel-05a-taxon.q42",
+      "ingest_to_graph": false,
+      "interval_secs": 0,
+      "enabled": false,
+      "created_at": 1794983611,
+      "updated_at": 1794983703,
+      "next_run_at": 0,
+      "last_run_at": 1794983703,
+      "last_status": "ok",
+      "last_sha256": "b61dc5cc0d84ca87e777d7d34555dc2c6229453890abe58dee9fa9a32710185d",
+      "last_q42": "dist/taxon.q42",
+      "run_count": 1
+    },
+    {
+      "id": "emel-index-ttl",
+      "kind": "compile",
+      "title": "Eucalyptus melliodora index Turtle -> .q42",
+      "source_path": "eco-intent/eucalyptus-melliodora/ontology/index.ttl",
+      "out_q42": "intenteco-emel-05a-index.q42",
+      "ingest_to_graph": false,
+      "interval_secs": 0,
+      "enabled": false,
+      "created_at": 1794983611,
+      "updated_at": 1794983703,
+      "next_run_at": 0,
+      "last_run_at": 1794983703,
+      "last_status": "ok",
+      "last_sha256": "c8d0323db28541804db63ab349c712aeadcfaf4671224d387d07bac10bcb7e06",
+      "last_q42": "dist/index.q42",
+      "run_count": 1
+    }
+  ]
+}
