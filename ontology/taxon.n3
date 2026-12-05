@@ -1,0 +1,44 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/eucalyptus-melliodora>
+    a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Eucalyptus melliodora A.Cunn. ex Schauer" ;
+    dwc:vernacularName "Yellow Box" ;
+    dwc:family "Myrtaceae" ;
+    dwc:order "Myrtales" ;
+    dwc:taxonConceptID <https://id.biodiversity.org.au/node/apni/5294597> ;
+    ecopunk:gbifUsageKey "3176794"^^xsd:integer ;
+    ecopunk:alaOccurrenceCount "26945"^^xsd:integer ;
+    ecopunk:domesticationStatus "wild_indigenous" ;
+    ecopunk:fireResponse "epicormic_resprouter_melliferous" ;
+    ecopunk:maxHeightM "22.0"^^xsd:double ;
+    ecopunk:canopyWidthM "17.5"^^xsd:double ;
+    ecopunk:rootDepthM "4.9"^^xsd:double ;
+    ecopunk:leafMassPerAreaGm2 "184.0"^^xsd:double ;
+    ecopunk:leafDryMatterContentMgG "450.0"^^xsd:double ;
+    ecopunk:leafNitrogenMgG "15.2"^^xsd:double ;
+    ecopunk:seedDryMassMg "0.55"^^xsd:double ;
+    prov:wasDerivedFrom <https://doi.org/10.1038/s41597-021-01006-6> , <https://id.biodiversity.org.au/node/apni/5294597> .
+
+<https://ecopunk.org/entity/taxa/corvus-coronoides> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/eucalyptus-melliodora> .
+<https://ecopunk.org/entity/taxa/dacelo-novaeguineae> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/eucalyptus-melliodora> .
+<https://ecopunk.org/entity/taxa/phascolarctos-cinereus> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/eucalyptus-melliodora> .
+
+{
+    ?bird ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/eucalyptus-melliodora> ;
+          ecopunk:landsOnBough ?tree .
+    ?tree ecopunk:taxon <https://ecopunk.org/entity/taxa/eucalyptus-melliodora> .
+} => {
+    ?tree ecopunk:activatesMorph <https://ecopunk.org/entity/taxa/eucalyptus-melliodora#morph_bough_perch_deflection> ;
+          ecopunk:emitsTopic <https://ecopunk.org/topic/bough_perch_impulse> .
+} .
+
+{
+    ?tree ecopunk:taxon <https://ecopunk.org/entity/taxa/eucalyptus-melliodora> ;
+          ecopunk:plantedOnSlopedTerrain ?cell .
+} => {
+    ?tree ecopunk:enforcesSubterraneanRootBoundaryIK <https://ecopunk.org/entity/taxa/eucalyptus-melliodora#joint_taproot_tip> .
+} .
